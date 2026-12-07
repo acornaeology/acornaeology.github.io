@@ -12,6 +12,10 @@
         "path": "../../acorn-adfs"
     },
     {
+        "repo": "https://github.com/acornaeology/acorn-vfs",
+        "path": "../../acorn-vfs"
+    },
+    {
         "repo": "https://github.com/acornaeology/acorn-econet-bridge",
         "path": "../../acorn-econet-bridge"
     },
